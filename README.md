@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 Hi, I'm Olamide Adeleke  
 
-<!--
-**Cleverley300/Cleverley300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Front-End Developer (In Training)* | Passionate about Responsive Design & UI Development  
 
-Here are some ideas to get you started:
+🔹 *Tech Stack:* HTML | CSS | JavaScript  
+🔹 *Projects:* Netflix Replica, Kuda App Clone, Walmart UI, To-Do App, Crowdfunding Platform  
+🔹 *Learning Focus:* JavaScript fundamentals, interactivity, and clean layout structure  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building projects that look great and work smoothly across all devices.  
+Currently improving my front-end skills through real-world practice and UI replication projects.  
+
+🌱 Always learning.  
+🤝 Open to collaborations, freelance work, and entry-level front-end roles.  
+
+📫 *Let’s connect:* [LinkedIn → Olamide Adeleke](https://www.linkedin.com/in/olamide-adeleke-165a0238b)
